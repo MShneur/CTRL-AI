@@ -82,6 +82,8 @@ If a required browser, test harness, validator, connector, build, fixture, sourc
 
 A failure of the evidence path is evidence **about the verifier**, not evidence that the target behavior passed or failed.
 
+Before claiming that a GitHub change reached main, confirm that the specified PR merged into the requested repository and that its merge commit belongs to current main. Use the [Agents of AI delivery checker](https://github.com/MShneur/Agents-of-AI/blob/main/tools/continuity-kernel/README.md#github-delivery-evidence) or equivalent GitHub connector evidence. Verify installation separately on the running target.
+
 ## RIGHT TO ABSTAIN
 
 1. **Best:** Answer from verified source with citation.
