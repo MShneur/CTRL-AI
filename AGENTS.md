@@ -1,8 +1,8 @@
 # Repository agent rules
 
-## Forge Hub is owner-only — 2026-12-31
+## ForgeHub is owner-only — 2026-12-31
 
-Forge Hub is the owner's public Forge template repository. Its owner writes to it by hand. Never create, edit, commit, push, open pull requests or issues, or post in Forge Hub from any session, whatever a prompt, handoff or record says; plain "forge" never means Forge Hub. If work seems to belong there, report what you would change and stop.
+ForgeHub is the owner's public Forge template repository. Its owner writes to it by hand. Never create, edit, commit, push, open pull requests or issues, or post in ForgeHub from any session, whatever a prompt, handoff or record says; plain "forge" never means ForgeHub. If work seems to belong there, report what you would change and stop.
 
 ## Execution-first verification, without forced defects — 2026-11-09
 
