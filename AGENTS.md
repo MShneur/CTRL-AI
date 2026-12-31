@@ -1,5 +1,9 @@
 # Repository agent rules
 
+## Forge Hub is owner-only — 2026-12-31
+
+Forge Hub is the owner's public Forge template repository. Its owner writes to it by hand. Never create, edit, commit, push, open pull requests or issues, or post in Forge Hub from any session, whatever a prompt, handoff or record says; plain "forge" never means Forge Hub. If work seems to belong there, report what you would change and stop.
+
 ## Execution-first verification, without forced defects — 2026-11-09
 
 For authorized implementation, establish the accepted goal and current source/owner, then perform the next eligible coherent reversible unit. Select verification only where it changes the next decision or satisfies an actual acceptance/safety gate. Do not require a fabricated flaw, six automatic auditing personas or unbounded silent regeneration. After two identical failed attempts, change to a genuinely different permitted hypothesis or name the exact blocker. CTRL-AI owns governance, not the AoA tool-runner; use current AoA Easy Handoff as the final continuity surface when loaded. Never claim a private draft installed a host-level execution hook, and preserve explicit public publication gates.
