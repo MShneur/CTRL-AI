@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "CTRL-AI: AI Governance Framework"
+abstract: "CTRL-AI is a portable, prompt-based AI governance framework that works across AI platforms. It provides instructions for evidence-based responses, productive dissent, and honest expression of uncertainty, with versions ranging from compact custom instructions to a full governance prompt."
+authors:
+  - given-names: Michael
+    family-names: Shneur
+    orcid: "https://orcid.org/0009-0007-4655-9415"
+repository-code: "https://github.com/MShneur/CTRL-AI"
+url: "https://github.com/MShneur/CTRL-AI"
+license: AGPL-3.0-only
+keywords:
+  - "artificial intelligence"
+  - "AI governance"
+  - "AI agents"
+  - "prompt engineering"
+  - "verification"
+  - "large language models"
+version: "9.3.0"
+# PLACEHOLDER: replace with the actual publication date before releasing.
+date-released: 2027-01-01
