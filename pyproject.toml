@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ctrl-ai"
+dynamic = ["version"]
+description = "CTRL-AI: a portable governance layer for AI work, with evidence discipline and human gates."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent"]
+
+[project.scripts]
+ctrl-ai = "ctrl_ai.cli:main"
+
+[tool.hatch.version]
+path = "ctrl_ai/__init__.py"
+
+[tool.hatch.build]
+exclude = ["**/__pycache__", "**/*.pyc"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["ctrl_ai"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"AGENTS.md" = "ctrl_ai/library/AGENTS.md"
+"CHANGELOG.md" = "ctrl_ai/library/CHANGELOG.md"
+"CITATION.cff" = "ctrl_ai/library/CITATION.cff"
+"CONTRIBUTING.md" = "ctrl_ai/library/CONTRIBUTING.md"
+"CTRL-AI.md" = "ctrl_ai/library/CTRL-AI.md"
+"ECOSYSTEM.md" = "ctrl_ai/library/ECOSYSTEM.md"
+"LICENSE" = "ctrl_ai/library/LICENSE"
+"README.md" = "ctrl_ai/library/README.md"
+"WIKI.md" = "ctrl_ai/library/WIKI.md"
+"adapters" = "ctrl_ai/library/adapters"
+"agents" = "ctrl_ai/library/agents"
+"behavior" = "ctrl_ai/library/behavior"
+"core" = "ctrl_ai/library/core"
+"enforcement-ceiling.md" = "ctrl_ai/library/enforcement-ceiling.md"
+"libraries" = "ctrl_ai/library/libraries"
+"llms-full.txt" = "ctrl_ai/library/llms-full.txt"
+"llms.txt" = "ctrl_ai/library/llms.txt"
+"modes" = "ctrl_ai/library/modes"
+"research" = "ctrl_ai/library/research"
+"runtime" = "ctrl_ai/library/runtime"
